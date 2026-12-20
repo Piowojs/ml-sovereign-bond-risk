@@ -1495,3 +1495,25 @@ untouched by the spec and still open as listed.
   collaborators to conflict with, so there's no cost to pushing
   immediately, and unpushed commits have previously piled up
   (12 at once, 2026-08-12) purely from not doing this by default.
+
+## Repo state check (2026-12-20)
+Read-only audit; nothing run, nothing regenerated.
+- **Pre-registration v0.5**: committed as `fb24bbb` (2026-11-17 18:17
+  +0100), on `origin/main`; no uncommitted changes to
+  `docs/stage1_h1_preregistration.md`. `main` was 0 ahead / 0 behind
+  origin at check time.
+- **Stage 3/4 toolbox: NEVER RAN.** `src/stage3_portfolio/` and
+  `src/stage4_evaluation/` are empty (no files, no tests); no commit
+  matches toolbox/stage3/stage4/HRP; `configs/params.yaml` has no
+  Stage 3/4 section at all (not even null placeholders); neither
+  CLAUDE.md nor state.md mentions a toolbox.
+- **Outcome-like files**: all tracked Stage 1/2/H1-related outputs
+  predate the v0.5 commit — none were produced under the v0.5 protocol.
+  Flagged as H1-adjacent and pre-v0.5: `data/processed/stage1_leadlag_pilot_events.csv`
+  (13-country pilot, 2026-08-11), `data/diagnostics/stage1/part3_confound_*.csv`
+  (exploratory confound check, 2026-11-15), `data/interim/ratings_h1_candidate.csv`
+  (candidate event panel, counts only, 2026-11-17 `3c1fba6`). Older
+  Stage 1/2 outputs in `data/processed/` date from 2026-07-29 to
+  2026-08-11 (pre-repair, current variant (a)). No H1 score/test output
+  under variant (c)/(b)/(c-f) exists. Untracked: three
+  `data/diagnostics/returns/*.csv` files (mtime 2026-11-15), left as-is.
